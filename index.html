@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Bouquet For You</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #442333, #100b12);
+  font-family: Georgia, serif;
+  color: #ffe3ee;
+  text-align: center;
+}
+
+.card {
+  padding: 35px 22px;
+  width: 90%;
+  max-width: 400px;
+  border: 1px solid #bd7895;
+  border-radius: 25px;
+  background: #251622;
+  box-shadow: 0 0 50px #c45b8b33;
+}
+
+h1 {
+  font-weight: normal;
+  font-size: 30px;
+}
+
+p {
+  color: #e9b9ce;
+}
+
+button {
+  background: #e9a6c4;
+  color: #402032;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#bouquet {
+  display: none;
+  font-size: 65px;
+  margin: 30px 0;
+  animation: appear 2s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(.3) rotate(-20deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div id="intro">
+    <h1>A Little Surprise ♡</h1>
+    <p>Someone prepared something special for you...</p>
+    <button onclick="openGift()">Open your gift ♡</button>
+  </div>
+
+  <div id="gift" style="display:none">
+    <h1>Just For You</h1>
+    <div id="bouquet">💐</div>
+    <p>A bouquet full of love ♡</p>
+  </div>
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("gift").style.display = "block";
+  document.getElementById("bouquet").style.display = "block";
+}
+</script>
+
+</body>
+</html>
